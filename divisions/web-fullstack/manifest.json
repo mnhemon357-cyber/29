@@ -1,0 +1,16 @@
+{
+  "name": "EMON INDUSTRY PVT LTD",
+  "short_name": "EMON INDUSTRY",
+  "description": "Building a Better Tomorrow \u2014 Desert Light Sovereign Systems",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f0e4",
+  "theme_color": "#f6f0e4",
+  "icons": [
+    {
+      "src": "assets/founder.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
